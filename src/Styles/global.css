@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #FAF6EE;
+  --ink: #141008;
+  --gold: #B8810E;
+  --gold2: #E9C46A;
+  --teal: #0D6B57;
+  --teal2: #1D9A7A;
+  --teal-light: #D4EDE7;
+  --muted: #6B5B44;
+  --border: rgba(20,16,8,0.1);
+  --white: #FFFFFF;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8rem;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+h2 em { font-style: italic; color: var(--teal); }
+
+.sec-eyebrow {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--teal2);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.sec-sub {
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 480px;
+}
