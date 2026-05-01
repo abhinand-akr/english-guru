@@ -63,7 +63,19 @@
 .lv-desc { font-size: 0.82rem; color: rgba(255,255,255,0.45); line-height: 1.6; }
 .lv.hot .lv-desc { color: rgba(255,255,255,0.8); }
 
+/* Tablet */
 @media (max-width: 768px) {
   .levels-section { padding: 4rem 1.75rem; }
-  .levels-grid { grid-template-columns: 1fr 1fr; }
+  .levels-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .lv { padding: 1.75rem 1.25rem; }
+  .lv-name { font-size: 1.4rem; }
+  .lv-badge { font-size: 0.6rem; padding: 0.2rem 0.65rem; }
+}
+
+/* Small mobile — stack all cards in one column */
+@media (max-width: 400px) {
+  .levels-grid { grid-template-columns: 1fr; }
 }
