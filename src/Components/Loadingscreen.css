@@ -1,0 +1,77 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.loading-screen.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loading-inner {
+  text-align: center;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.loading-animation {
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 8px 24px rgba(233,196,106,0.3));
+}
+
+.loading-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  color: var(--white);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+.loading-name span { color: var(--gold2); }
+
+.loading-tagline {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.loading-bar {
+  width: 200px;
+  height: 3px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 100px;
+  margin: 0 auto 0.75rem;
+  overflow: hidden;
+}
+
+.loading-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold2), var(--teal2));
+  border-radius: 100px;
+  transition: width 0.1s ease;
+  width: 0%;
+}
+
+.loading-percent {
+  font-size: 0.85rem;
+  color: var(--gold2);
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-inner { animation: none; opacity: 1; transform: scale(1); }
+  .loading-fill { transition: none; }
+}

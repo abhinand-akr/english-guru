@@ -36,7 +36,7 @@ export default function Contact() {
               <div className="contact-icon">💬</div>
               <div>
                 <div className="contact-label">WhatsApp</div>
-                <div className="contact-value">+91 99999 99999</div>
+                <div className="contact-value">+91 7907233157</div>
               </div>
             </div>
           </div>

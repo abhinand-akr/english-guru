@@ -1,0 +1,57 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-primary);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+  mix-blend-mode: difference;
+  will-change: transform, width, height;
+  opacity: 1;
+  visibility: visible;
+}
+
+.custom-cursor::after {
+  content: '';
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  transform: translate(-50%, -50%);
+}
+
+.custom-cursor.cursor-hover {
+  width: 28px;
+  height: 28px;
+  border-color: var(--accent-secondary);
+  background: transparent;
+}
+
+.custom-cursor.cursor-hover::after {
+  width: 4px;
+  height: 4px;
+}
+
+.custom-cursor.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .custom-cursor {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .custom-cursor {
+    display: none !important;
+  }
+}

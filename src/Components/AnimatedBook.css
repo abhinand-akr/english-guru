@@ -1,0 +1,34 @@
+.animated-book {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 500px;
+  max-height: 500px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.animated-book > div {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 768px) {
+  .animated-book {
+    max-width: 350px;
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .animated-book {
+    max-width: 280px;
+    max-height: 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-book {
+    /* Keep static book visible */
+  }
+}
